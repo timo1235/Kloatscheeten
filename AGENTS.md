@@ -1,4 +1,4 @@
-# Project Memory
+# Kloatscheeten — project rules for agents
 
 ## Infrastructure
 - Server always runs via **Docker** (never start directly with `npx tsx`)
@@ -11,7 +11,7 @@
 - SSH: `ssh root@unraid`
 - Path on Unraid: `/mnt/user/appdata/cloatscheeten`
 - Deploy: `ssh root@unraid "cd /mnt/user/appdata/cloatscheeten && git pull && docker compose up -d --build"`
-- Details: see `docs/hosting.md`
+- Details: see [`docs/hosting.md`](docs/hosting.md)
 
 ## Tech Stack
 - Backend: Express + Socket.io + better-sqlite3, run via `tsx`
@@ -30,5 +30,6 @@
 
 ## Conventions
 - UI texts in German with real umlauts (äöü), not ae/oe/ue
-- Code, comments, and memory files in English
+- Code, comments, and agent rule files (this AGENTS.md) in English
+- Project knowledge belongs in this repo (AGENTS.md or docs/), never in memory stores in the user's home directory
 - No Co-Authored-By or AI hints in git commits
